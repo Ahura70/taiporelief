@@ -1,0 +1,16 @@
+DROP POLICY IF EXISTS "Anyone can insert donations" ON public.donations;
+DROP POLICY IF EXISTS "Authenticated users can view all donations" ON public.donations;
+DROP POLICY IF EXISTS "Only authenticated users can create alerts" ON public.emergency_alerts;
+DROP POLICY IF EXISTS "Anyone can submit feedback" ON public.feedback;
+DROP POLICY IF EXISTS "Anyone can submit financial aid applications" ON public.financial_aid_applications;
+DROP POLICY IF EXISTS "Authenticated users can update applications" ON public.financial_aid_applications;
+DROP POLICY IF EXISTS "Authenticated users can view applications" ON public.financial_aid_applications;
+DROP POLICY IF EXISTS "Authenticated users can insert occupancy" ON public.housing_occupancy;
+DROP POLICY IF EXISTS "Authenticated users can update occupancy" ON public.housing_occupancy;
+DROP POLICY IF EXISTS "Authenticated users can insert occupancy history" ON public.housing_occupancy_history;
+DROP POLICY IF EXISTS "Authenticated users can insert news" ON public.news_updates;
+DROP POLICY IF EXISTS "Authenticated users can update news" ON public.news_updates;
+DROP POLICY IF EXISTS "Anyone can insert safety reports" ON public.safety_reports;
+DROP POLICY IF EXISTS "Authenticated users can view all safety reports" ON public.safety_reports;
+DROP POLICY IF EXISTS "Authenticated users can insert timeline events" ON public.timeline_events;
+DROP POLICY IF EXISTS "Anyone can insert volunteer registrations" ON public.volunteer_registrations;

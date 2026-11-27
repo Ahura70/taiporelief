@@ -1,0 +1,1 @@
+- Site shut down per HK government request (Nov 2026); / shows only the remembrance page. Do not restore relief features unless the user asks.
